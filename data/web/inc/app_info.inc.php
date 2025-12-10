@@ -1,0 +1,11 @@
+<?php
+  $MAILCOW_GIT_VERSION="2025-02";
+  $MAILCOW_LAST_GIT_VERSION="";
+  $MAILCOW_GIT_OWNER="mailcow";
+  $MAILCOW_GIT_REPO="mailcow-dockerized";
+  $MAILCOW_GIT_URL="https://github.com/mailcow/mailcow-dockerized";
+  $MAILCOW_GIT_COMMIT="a632980871d6b94087cfd513c92cd9cad6f7e819";
+  $MAILCOW_GIT_COMMIT_DATE="2025-02-27 11:48:57 +0100";
+  $MAILCOW_BRANCH="master";
+  $MAILCOW_UPDATEDAT=1741957145;
+?>

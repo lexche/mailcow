@@ -1,0 +1,1 @@
+server_name lexanar.mail.ru autodiscover.* autoconfig.* ;
